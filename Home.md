@@ -8,9 +8,9 @@ URL: [https://saas-app-007.uc.r.appspot.com)
 
 
 
-![Screen Shot Example](images/appRunning1.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/appRunning1.png)
 
-![Screen Shot Example](images/appRunning2_latest.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/appRunning2_latest.png)
 
 
 ## Explanation
@@ -21,62 +21,62 @@ Create a new project in your Google cloud console.
 
 Add your Project Name
 
-![Screen Shot Example](images/c1.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c1.png)
 Click Create
 
-![Screen Shot Example](images/c2.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c2.png)
 
 Go to Your Project
 
-![Screen Shot Example](images/c3.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c3.png)
 From Navigation menu Go to
 
 	App Engine => Dashboard
 	
-![Screen Shot Example](images/c4.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c4.png)
 
 Click Create Appliaction
 
-![Screen Shot Example](images/c5.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c5.png)
 
 In language select Java
 
-![Screen Shot Example](images/c6.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c6.png)
 
 
 Click Next
 
-![Screen Shot Example](images/c7.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c7.png)
 
 Go To API Services 
 
-![Screen Shot Example](images/c8.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c8.png)
 
 Search Cloud Vision API
 
-![Screen Shot Example](images/c9.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c9.png)
 
 Enable API
 
-![Screen Shot Example](images/c10.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c10.png)
 
 Go to IAM & Admin 
 
-![Screen Shot Example](images/c11.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c11.png)
 
 Go to Service Account
 
-![Screen Shot Example](images/c12.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c12.png)
 
 Create service
 
-![Screen Shot Example](images/c13.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c13.png)
 Go to APIs & Services => Credentials => Create credentials
-![Screen Shot Example](images/c14.png)
-![Screen Shot Example](images/c15.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c14.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c15.png)
 
 
-![Screen Shot Example](images/c16.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/c16.png)
 
 
 
@@ -87,15 +87,15 @@ Click on Create New Project
 
 Go to Google App Engine Standard Java Project
 Add your Project name.
-![Screen Shot Example](images/e1.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/e1.png)
 
 
 Check Create as Maven Project.
 
 
-![Screen Shot Example](images/e2.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/e2.png)
 
-![Screen Shot Example](images/e3.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/e3.png)
 
 Add neccessary dependencies in pom.xml file. In this google-cloud-vision - artifact is necessary for detecting labels. 
 
@@ -125,7 +125,7 @@ BLOB - Binary Large OBject.BLOB is a collection of binary data that is stored as
 
 
 After creating app deploy your project to google cloud in the cloud project created.
-![Screen Shot Example](images/e4.png)
+![Screen Shot Example](https://github.com/rishabparekh14/GoogleCloudComputerVision-Websystem/blob/master/images/e4.png)
 
 
 ### State of system :- This application runs properly and able to detect images
